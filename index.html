@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DEENOVA — platform edukasi Islam interaktif untuk pelajar dan mahasiswa.">
+  <title>DEENOVA — Islamic Interactive Learning</title>
+<style>
+500;600;700&display=swap');
+:root{--green:#126b50;--green2:#0b4e3c;--mint:#e9f4ee;--gold:#d5a84c;--ink:#1c2d27;--muted:#788780;--line:#e8eee9;--paper:#fbfcfa;--white:#fff;--shadow:0 12px 35px rgba(20,62,45,.07)}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:14px}.app-shell{display:flex;min-height:100vh}.sidebar{width:250px;background:#fff;border-right:1px solid var(--line);padding:27px 18px 18px;display:flex;flex-direction:column;position:fixed;inset:0 auto 0 0;z-index:10}.brand{display:flex;gap:12px;align-items:center;text-decoration:none;color:var(--ink);padding:0 8px 35px}.brand-mark{height:42px;width:42px;border-radius:14px;background:var(--green);color:#fff;display:grid;place-items:center;font-family:Georgia,serif;font-size:28px}.brand b{display:block;font-size:16px;letter-spacing:1.5px}.brand small{display:block;color:var(--muted);font-size:10px;margin-top:3px}.side-label{font-size:10px;letter-spacing:1.5px;color:#9aa79f;font-weight:800;padding:0 12px 12px}.side-nav{display:grid;gap:5px}.nav-item{border:0;background:transparent;text-align:left;padding:12px 13px;border-radius:11px;color:#65736c;font:600 12px inherit;cursor:pointer;display:flex;align-items:center;gap:13px}.nav-item span{font-size:18px;width:20px;text-align:center}.nav-item:hover,.nav-item.active{background:var(--mint);color:var(--green)}.sidebar-bottom{margin-top:auto}.mini-card{background:#f4f8f4;border:1px solid #e9f0e9;border-radius:15px;padding:15px;margin:0 3px 18px}.mini-icon{color:var(--gold);font-size:22px;margin-bottom:8px}.mini-card b{font-size:12px}.mini-card p{font-size:10px;color:var(--muted);line-height:1.6;margin:6px 0 0}.profile{border-top:1px solid var(--line);padding:17px 3px 0;display:flex;align-items:center;gap:9px}.avatar{height:34px;width:34px;border-radius:50%;background:#e7f1e9;color:var(--green);display:grid;place-items:center;font-weight:800}.profile b{font-size:10px;display:block}.profile small{font-size:9px;color:var(--muted)}.profile button{margin-left:auto;border:0;background:none;color:var(--muted);cursor:pointer}.main{margin-left:250px;width:calc(100% - 250px);min-width:0}.topbar{height:72px;background:rgba(255,255,255,.9);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 42px;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}.breadcrumb{font-size:11px;color:var(--muted)}.breadcrumb span{padding:0 9px;color:#c2cbc4}.breadcrumb b{color:var(--ink)}.top-actions{display:flex;gap:12px;align-items:center}.date-pill{font-size:10px;color:#718077;background:#f4f7f3;padding:9px 12px;border-radius:20px}.icon-button,.mobile-menu{border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 11px;cursor:pointer;color:var(--green)}.mobile-menu{display:none}.content{max-width:1280px;margin:auto;padding:34px 42px 55px;min-height:calc(100vh - 120px)}footer{text-align:center;color:#a0aaa3;font-size:10px;padding:18px;border-top:1px solid var(--line)}footer span{color:var(--gold);padding:0 5px}.eyebrow{font-size:10px;font-weight:800;letter-spacing:1.7px;color:var(--green);text-transform:uppercase}.page-title{font-size:27px;letter-spacing:-1px;margin:9px 0 7px}.subtext{color:var(--muted);line-height:1.7;font-size:12px;margin:0}.hero{background:linear-gradient(115deg,#0b4e3c,#167353 65%,#287d5d);border-radius:22px;padding:35px 38px;color:#fff;display:grid;grid-template-columns:1.3fr .7fr;gap:20px;overflow:hidden;position:relative;box-shadow:var(--shadow)}.hero:after{content:"۞";position:absolute;right:7%;top:-65px;font-family:Georgia;font-size:270px;color:rgba(255,255,255,.06)}.hero .eyebrow{color:#c5e4d2}.hero h1{font-size:30px;line-height:1.25;letter-spacing:-1px;max-width:550px;margin:13px 0}.hero p{color:#d6e9df;line-height:1.8;font-size:12px;max-width:510px}.hero-art{display:flex;align-items:center;justify-content:center;position:relative;z-index:1}.orb{height:170px;width:170px;border-radius:50%;border:1px solid rgba(255,255,255,.28);display:grid;place-items:center;font-family:Georgia;font-size:100px;color:#f3dca9;background:rgba(255,255,255,.06);box-shadow:0 0 0 18px rgba(255,255,255,.035),0 0 0 38px rgba(255,255,255,.025)}.btn{border:0;border-radius:10px;padding:12px 17px;background:var(--green);color:white;font:700 11px 'Plus Jakarta Sans';cursor:pointer;display:inline-flex;align-items:center;gap:8px}.btn:hover{background:var(--green2)}.btn.light{background:#fff;color:var(--green);margin-top:8px}.btn.outline{background:#fff;color:var(--green);border:1px solid #dce9df}.btn.gold{background:#f5e9ca;color:#74551b}.btn.small{padding:9px 12px;font-size:10px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:20px 0 28px}.stat,.panel,.lesson-card,.feature-card,.achievement-card{background:#fff;border:1px solid var(--line);border-radius:15px;box-shadow:0 5px 20px rgba(20,62,45,.025)}.stat{padding:16px 18px}.stat-top{display:flex;justify-content:space-between;color:var(--muted);font-size:10px}.stat-icon{height:27px;width:27px;border-radius:9px;background:var(--mint);color:var(--green);display:grid;place-items:center}.stat strong{font-size:23px;display:block;margin:10px 0 2px}.stat small{font-size:9px;color:var(--muted)}.section-head{display:flex;justify-content:space-between;align-items:end;margin:28px 0 14px}.section-head h2{font-size:16px;margin:0 0 5px}.section-head p{font-size:10px;color:var(--muted);margin:0}.text-link{border:0;background:none;color:var(--green);font:700 10px inherit;cursor:pointer}.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.feature-card,.lesson-card{padding:18px;cursor:pointer;transition:.2s}.feature-card:hover,.lesson-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.card-icon{height:42px;width:42px;border-radius:13px;background:var(--mint);display:grid;place-items:center;font-size:20px;color:var(--green);margin-bottom:15px}.feature-card h3,.lesson-card h3{font-size:13px;margin:0 0 7px}.feature-card p,.lesson-card p{font-size:10px;line-height:1.7;color:var(--muted);margin:0}.tag{display:inline-block;background:#f2f6f2;color:#54715e;padding:5px 8px;border-radius:20px;font-size:9px;font-weight:700;margin:0 4px 8px 0}.progress-track{height:7px;border-radius:10px;background:#edf2ed;overflow:hidden}.progress-fill{height:100%;background:linear-gradient(90deg,#167353,#8cbd8d);border-radius:10px}.panel{padding:20px}.panel h3{font-size:13px;margin:0 0 12px}.continue-row{display:flex;align-items:center;gap:13px;padding:12px 0;border-bottom:1px solid var(--line)}.continue-row:last-child{border:0}.continue-icon{height:38px;width:38px;border-radius:11px;background:#f4f7ed;display:grid;place-items:center;font-size:18px}.continue-row div:nth-child(2){flex:1}.continue-row b{font-size:10px;display:block;margin-bottom:4px}.continue-row small{font-size:9px;color:var(--muted)}.continue-row button{border:0;background:none;color:var(--green);font-weight:700;cursor:pointer}.lesson-layout{display:grid;grid-template-columns:260px 1fr;gap:18px;margin-top:22px}.category-list{display:grid;gap:7px}.category-btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:12px;text-align:left;font:600 10px 'Plus Jakarta Sans';color:#627168;cursor:pointer}.category-btn.active{border-color:#a9cdb5;background:#f0f7f1;color:var(--green)}.lesson-detail{line-height:1.8;font-size:12px;color:#53635a}.lesson-detail h2{color:var(--ink);font-size:20px}.lesson-detail h3{font-size:14px;color:var(--green);margin:22px 0 7px}.lesson-detail ul{padding-left:20px}.lesson-detail li{margin:5px 0}.callout{background:#f2f7f1;border-left:3px solid var(--green);padding:13px 15px;border-radius:0 10px 10px 0;margin:16px 0;color:#496052;font-size:11px}.quiz-wrap{max-width:760px;margin:20px auto}.quiz-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.quiz-question{font-size:19px;line-height:1.5;margin:25px 0}.answer{width:100%;text-align:left;border:1px solid var(--line);border-radius:11px;padding:14px;background:#fff;margin:6px 0;font:600 11px 'Plus Jakarta Sans';cursor:pointer;color:#42544a}.answer:hover{border-color:#91b9a0;background:#f6faf6}.answer.selected{border-color:var(--green);background:#eef7f0}.answer.correct{border-color:#4d9a66;background:#eaf7ed}.answer.wrong{border-color:#d68b76;background:#fff1ed}.feedback{padding:13px;border-radius:10px;background:#f3f7f2;font-size:11px;line-height:1.7;margin:13px 0}.quiz-actions{display:flex;justify-content:space-between;margin-top:18px}.audio-card{display:grid;grid-template-columns:60px 1fr auto;gap:15px;align-items:center;padding:17px;border:1px solid var(--line);border-radius:13px;margin:10px 0;background:#fff}.audio-symbol{height:52px;width:52px;background:var(--mint);border-radius:14px;display:grid;place-items:center;color:var(--green);font-size:22px}.audio-card h3{font-size:12px;margin:0 0 5px}.audio-card p{font-size:10px;color:var(--muted);margin:0}.audio-controls{display:flex;gap:7px;align-items:center}.audio-controls select{border:1px solid var(--line);border-radius:8px;padding:8px;font-size:10px}.arabic{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:30px;line-height:2.1;text-align:right;color:#234c39;direction:rtl}.verse-card{padding:20px;border:1px solid var(--line);border-radius:14px;background:#fff;margin:12px 0}.verse-ref{color:var(--green);font-size:10px;font-weight:800}.translation{font-size:12px;line-height:1.8;color:#58685e;margin:10px 0}.table-like{display:grid;gap:9px}.progress-item{padding:14px;border:1px solid var(--line);border-radius:12px;background:#fff}.progress-item-top{display:flex;justify-content:space-between;font-size:10px;margin-bottom:10px}.achievement-card{padding:18px;text-align:center}.achievement-icon{height:58px;width:58px;border-radius:50%;background:#f7efd9;color:#a57b28;display:grid;place-items:center;font-size:25px;margin:0 auto 12px}.achievement-card.locked{opacity:.48;filter:grayscale(.7)}.achievement-card h3{font-size:12px;margin:0 0 6px}.achievement-card p{font-size:10px;color:var(--muted);line-height:1.6}.empty{padding:25px;text-align:center;color:var(--muted);font-size:11px}.search{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:11px 'Plus Jakarta Sans';outline:none;margin:12px 0}.search:focus{border-color:#8ab59a}.toast{position:fixed;bottom:25px;right:25px;background:#173e30;color:#fff;padding:12px 16px;border-radius:10px;font-size:11px;opacity:0;transform:translateY(8px);transition:.25s;z-index:30;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}.muted{color:var(--muted)}.small-note{font-size:9px;color:var(--muted);line-height:1.7}.two-col{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}.hidden{display:none!important}
+@media(max-width:1000px){.sidebar{width:220px}.main{margin-left:220px;width:calc(100% - 220px)}.content{padding:28px 25px}.topbar{padding:0 25px}.stats{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.sidebar{transform:translateX(-100%);transition:.25s;width:260px;box-shadow:var(--shadow)}.sidebar.open{transform:translateX(0)}.main{margin-left:0;width:100%}.topbar{height:60px;padding:0 15px}.mobile-menu{display:block}.date-pill{display:none}.content{padding:22px 15px}.hero{grid-template-columns:1fr;padding:25px}.hero h1{font-size:25px}.hero-art{display:none}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:20px}.grid-3,.grid-2,.two-col{grid-template-columns:1fr}.lesson-layout{grid-template-columns:1fr}.category-list{grid-template-columns:repeat(2,1fr)}.page-title{font-size:23px}.audio-card{grid-template-columns:48px 1fr}.audio-controls{grid-column:1/-1;justify-content:flex-end}.breadcrumb{font-size:10px}}
+
+
+/* DEENOVA COLORFUL EDITION */
+:root{--green:#126b50;--green2:#0b4e3c;--mint:#e4f3e9;--gold:#d5a84c;--ink:#17352b;--muted:#687d73;--line:#dcebe1;--paper:#eef5f0;--white:#fff;--shadow:0 14px 35px rgba(15,65,45,.09)}
+body{background:linear-gradient(135deg,#e9f3ed 0%,#f4f0e5 48%,#e9f1f5 100%);color:var(--ink)}
+.sidebar{background:linear-gradient(180deg,#0b4e3c 0%,#126b50 58%,#174f46 100%);border:0;color:#fff;box-shadow:8px 0 28px rgba(10,60,43,.12)}
+.brand{color:#fff}.brand-mark{background:linear-gradient(135deg,#e8c879,#fff0c5);color:#174d3b;box-shadow:0 7px 18px #062f2540}
+.brand small,.side-label{color:#c2dfcf}.nav-item{color:#d7e9df}.nav-item:hover,.nav-item.active{background:rgba(255,255,255,.16);color:#fff;box-shadow:inset 3px 0 #e8c879}
+.mini-card{background:linear-gradient(135deg,#e5f2e8,#f7edcf);border:1px solid #ffffff70;color:#174b39}.mini-card p{color:#587266}
+.profile{border-color:#ffffff35}.avatar{background:#f1dfad;color:#174b39}.profile small{color:#c2dfcf}.profile button{color:#e8d69e}
+.main{background:transparent}.topbar{background:rgba(247,251,247,.88);border-color:#dcebe1}.content{padding-top:30px}
+.hero{background:linear-gradient(115deg,#0b4e3c 0%,#137653 58%,#2b8b69 100%);border:1px solid #ffffff30;box-shadow:0 18px 42px rgba(12,75,52,.18)}
+.stat{background:linear-gradient(145deg,#fff 0%,#eaf5ed 100%);border:1px solid #d7e9dc;box-shadow:0 8px 22px rgba(24,77,53,.06);position:relative;overflow:hidden}
+.stat:after{content:"";position:absolute;width:74px;height:74px;border-radius:50%;right:-28px;bottom:-35px;background:#cfe8d6;opacity:.65}
+.stat:nth-child(2){background:linear-gradient(145deg,#fff,#e8f1fa)}.stat:nth-child(2) .stat-icon{background:#dceafa;color:#356a9b}
+.stat:nth-child(3){background:linear-gradient(145deg,#fff,#fbf0d9)}.stat:nth-child(3) .stat-icon{background:#f7e8c4;color:#9a6a17}
+.stat:nth-child(4){background:linear-gradient(145deg,#fff,#f1eafa)}.stat:nth-child(4) .stat-icon{background:#e9def6;color:#77549c}
+.panel{background:linear-gradient(145deg,#fff 0%,#f0f7f1 100%);border:1px solid #dcebe1;box-shadow:var(--shadow)}
+.feature-card,.lesson-card{border:1px solid #dcebe1;box-shadow:0 8px 22px rgba(24,77,53,.055)}
+.feature-card:nth-child(4n+1),.lesson-card:nth-child(4n+1){background:linear-gradient(145deg,#fff,#e6f4e9)}
+.feature-card:nth-child(4n+2),.lesson-card:nth-child(4n+2){background:linear-gradient(145deg,#fff,#eaf1fa)}
+.feature-card:nth-child(4n+3),.lesson-card:nth-child(4n+3){background:linear-gradient(145deg,#fff,#fbf1dc)}
+.feature-card:nth-child(4n),.lesson-card:nth-child(4n){background:linear-gradient(145deg,#fff,#f1eafa)}
+.card-icon{background:rgba(255,255,255,.8);box-shadow:0 4px 12px rgba(20,70,48,.07)}.tag{background:#dceee1;color:#28634b}
+.continue-icon{background:linear-gradient(135deg,#e0f1e4,#f7edcf);color:#176348}.progress-track{background:#dce9df}
+.category-btn{background:linear-gradient(120deg,#fff,#f0f7f1);border-color:#dcebe1}.category-btn.active{background:linear-gradient(120deg,#dff1e4,#f8efd8);border-color:#94c3a3}
+.lesson-detail{background:linear-gradient(145deg,#fff,#f1f7f2);border:1px solid #dcebe1;border-radius:16px;padding:24px}
+.callout{background:linear-gradient(100deg,#e1f1e5,#f8f0d9);border-left-color:#c49a3b}
+.quiz-wrap{background:linear-gradient(145deg,#fff,#edf6ef);border:1px solid #dcebe1;border-radius:20px;padding:26px;box-shadow:var(--shadow)}
+.answer{background:linear-gradient(100deg,#fff,#f4f8f4);border-color:#dcebe1}.answer:hover,.answer.selected{background:#e5f3e8}
+.answer.correct{background:#e0f2e3}.answer.wrong{background:#fff0e9}.feedback{background:linear-gradient(100deg,#e4f3e7,#f8f0dc)}
+.audio-card{background:linear-gradient(110deg,#fff,#eaf4ed);border-color:#dcebe1;box-shadow:0 6px 18px rgba(20,70,48,.05)}
+.audio-symbol{background:linear-gradient(135deg,#d8efdf,#f7edcf)}
+.verse-card{background:linear-gradient(145deg,#fff,#f4f0df);border-color:#e8dfc5;box-shadow:0 7px 18px rgba(90,72,30,.05)}
+.arabic{color:#14553d}.progress-item,.achievement-card{background:linear-gradient(120deg,#fff,#edf5ef);border-color:#dcebe1}
+button,.btn,.icon-button{transition:all .2s ease}.btn{box-shadow:0 6px 14px rgba(12,75,52,.14)}
+footer{color:#71877a;border-color:#dcebe1}
+@media(max-width:900px){.sidebar{background:linear-gradient(180deg,#0b4e3c,#126b50)}.topbar{background:rgba(247,251,247,.94)}}
+
+/* GROUP IDENTITY + TEAM PROFILE */
+.group-caption{font-size:8px!important;letter-spacing:.65px;color:#e9d89e!important;margin-top:5px!important;font-weight:800}
+.team-hero{padding:32px 36px;border-radius:22px;color:#fff;background:linear-gradient(120deg,#0b4e3c,#167353 62%,#c19a4b);box-shadow:0 18px 42px rgba(12,75,52,.16);position:relative;overflow:hidden}
+.team-hero:after{content:"۞";position:absolute;right:6%;top:-55px;font:220px Georgia;color:#ffffff12}
+.team-hero .eyebrow{color:#f0dca6}.team-hero h1{font-size:28px;margin:12px 0}.team-hero p{max-width:760px;line-height:1.8;color:#e0eee6;font-size:12px}
+.team-pill{display:inline-block;margin-top:10px;padding:9px 14px;border-radius:30px;background:#ffffff20;border:1px solid #ffffff45;color:#fff;font-size:10px;font-weight:800;letter-spacing:1px}
+.team-grid{margin-bottom:18px}
+.team-member{padding:22px;border-radius:17px;border:1px solid #d8e9dd;background:linear-gradient(140deg,#fff 0%,#e7f3e9 100%);box-shadow:0 9px 24px rgba(20,70,48,.07)}
+.team-member:nth-child(2){background:linear-gradient(140deg,#fff,#eaf1fa);border-color:#d9e5f2}
+.team-member:nth-child(3){background:linear-gradient(140deg,#fff,#fbf1dc);border-color:#eee2c5}
+.team-member:nth-child(4){background:linear-gradient(140deg,#fff,#f1eafa);border-color:#e5d9f0}
+.member-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}
+.member-avatar{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,#0e6549,#248b67);color:#fff;font-size:23px;font-weight:800;box-shadow:0 7px 15px #13583b30}
+.team-member:nth-child(2) .member-avatar{background:linear-gradient(135deg,#456b9a,#7b9fc9)}
+.team-member:nth-child(3) .member-avatar{background:linear-gradient(135deg,#a77a2c,#d2ad62)}
+.team-member:nth-child(4) .member-avatar{background:linear-gradient(135deg,#75549b,#a98acb)}
+.member-no{font-size:11px;color:#8b9b90;font-weight:800;letter-spacing:1px}
+.member-role{font-size:9px;text-transform:uppercase;letter-spacing:1.3px;color:#54836a;font-weight:800}
+.team-member h3{font-size:15px;line-height:1.5;margin:7px 0 12px;color:#183d2e}
+.member-nim{display:inline-block;background:#ffffffb8;border:1px solid #dce9df;padding:8px 11px;border-radius:9px;color:#708078;font-size:10px}
+.member-nim b{color:#214b37;letter-spacing:.4px}
+.team-note{display:flex;gap:16px;align-items:flex-start;padding:22px;border-radius:17px;background:linear-gradient(110deg,#0b4e3c,#176d50 70%,#c49b4e);color:#fff;box-shadow:0 12px 28px #0c4b3425}
+.team-note-icon{width:42px;height:42px;flex:none;display:grid;place-items:center;background:#ffffff20;border-radius:13px;color:#f4dfa7;font-size:23px}
+.team-note h3{font-size:14px;margin:2px 0 8px}.team-note p{font-size:11px;line-height:1.8;color:#e0eee6;margin:0 0 10px}.team-note small{font-size:9px;color:#f1dfb0;font-weight:700;letter-spacing:.4px}
+@media(max-width:700px){.team-hero{padding:25px}.team-hero h1{font-size:23px}.team-note{padding:17px}}
+</style>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="home">
+        <span class="brand-mark">د</span>
+        <span><b>DEENOVA</b><small>Islamic Learning Space</small><small class="group-caption">KELOMPOK 1 • UNIVERSITAS MUHAMMADIYAH SURABAYA</small></span>
+      </a>
+      <div class="side-label">MENU UTAMA</div>
+      <nav class="side-nav">
+        <button class="nav-item active" data-page="home"><span>⌂</span> Beranda</button>
+        <button class="nav-item" data-page="learn"><span>▤</span> Pusat Belajar</button>
+        <button class="nav-item" data-page="quiz"><span>✎</span> Smart Quiz</button>
+        <button class="nav-item" data-page="audio"><span>♫</span> Audio Learning</button>
+        <button class="nav-item" data-page="quran"><span>۞</span> Quran Corner</button>
+        <button class="nav-item" data-page="progress"><span>▥</span> Progres Saya</button>
+        <button class="nav-item" data-page="achievements"><span>♜</span> Pencapaian</button>
+        <button class="nav-item" data-page="team"><span>♙</span> Profil Kelompok</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="mini-card"><div class="mini-icon">✦</div><b>Terus bertumbuh</b><p>Belajar sedikit demi sedikit, secara konsisten.</p></div>
+        <div class="profile"><div class="avatar">S</div><div><b id="profileName">Sahabat Deenova</b><small>Pelajar / Mahasiswa</small></div><button id="editName" title="Ubah nama">✎</button></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Buka menu">☰</button>
+        <div class="breadcrumb">Ruang belajar <span>/</span> <b id="crumb">Beranda</b></div>
+        <div class="top-actions"><span class="date-pill" id="today"></span><button class="icon-button" id="resetProgress" title="Reset progres">↻</button></div>
+      </header>
+      <div class="content" id="appContent"></div>
+      <footer>DEENOVA <span>•</span> Belajar Islam Lebih Mudah, Interaktif, dan Menyenangkan.</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+<script>
+/* Konten pembelajaran DEENOVA. Materi merupakan pengantar; diskusi fikih rinci perlu merujuk guru/ustaz dan sumber otoritatif. */
+const MATERIALS = [
+ {id:"akidah",category:"Akidah & Tauhid",icon:"☼",level:"Dasar",title:"Mengenal Akidah dan Tauhid",duration:"8 menit",
+  intro:"Akidah adalah keyakinan dasar seorang Muslim. Tauhid berarti mengesakan Allah dalam keyakinan dan ibadah.",
+  sections:[
+   ["Apa itu akidah?","Akidah berasal dari kata yang bermakna ikatan atau keyakinan yang kuat. Dalam Islam, akidah mencakup keimanan kepada Allah, malaikat, kitab-kitab, rasul, hari akhir, serta qada dan qadar."],
+   ["Makna tauhid","Tauhid menegaskan bahwa Allah Maha Esa, tidak memiliki sekutu, dan hanya Allah yang berhak disembah. Keyakinan ini menjadi dasar orientasi hidup seorang Muslim."],
+   ["Enam rukun iman","1) Iman kepada Allah. 2) Malaikat. 3) Kitab-kitab Allah. 4) Rasul-rasul Allah. 5) Hari akhir. 6) Qada dan qadar."],
+   ["Penerapan dalam kehidupan","Menjaga keikhlasan, berdoa dan beribadah kepada Allah, bersikap jujur, tidak bergantung secara mutlak pada selain Allah, serta menghormati sesama manusia."]
+  ],reflection:"Bagaimana keyakinan kepada Allah dapat memengaruhi keputusan yang kamu ambil ketika tidak ada orang lain yang melihat?",
+  refs:["QS. Al-Ikhlas [112]: 1–4","Hadis Jibril tentang iman, Islam, dan ihsan (Sahih Muslim, Kitab al-Iman)"]},
+ {id:"akhlak",category:"Akhlak & Adab",icon:"♡",level:"Dasar",title:"Akhlak Mulia dalam Kehidupan",duration:"7 menit",
+  intro:"Akhlak adalah perilaku dan karakter yang tercermin dalam hubungan manusia dengan Allah, sesama, dan lingkungan.",
+  sections:[
+   ["Jujur dan amanah","Jujur berarti menyampaikan sesuatu sesuai kenyataan. Amanah berarti menjaga kepercayaan dan menunaikan tanggung jawab."],
+   ["Adab menuntut ilmu","Meluruskan niat, menghormati guru, bersungguh-sungguh, memeriksa kebenaran informasi, tidak merendahkan teman, dan mengamalkan ilmu."],
+   ["Etika digital","Tabayyun sebelum membagikan informasi, menjaga privasi, menggunakan bahasa santun, menghindari perundungan, serta menghargai karya orang lain."],
+   ["Peduli lingkungan","Menjaga kebersihan, tidak boros, mengurangi sampah, menggunakan sumber daya secara bijak, dan tidak merusak alam."]
+  ],reflection:"Apa satu kebiasaan digital yang dapat kamu ubah agar lebih mencerminkan akhlak Islam?",
+  refs:["QS. Al-Ahzab [33]: 70 tentang perkataan yang benar","QS. Al-Hujurat [49]: 6 tentang tabayyun","QS. Al-A'raf [7]: 31 tentang tidak berlebih-lebihan"]},
+ {id:"fikih",category:"Fikih Ibadah",icon:"☾",level:"Dasar",title:"Memahami Dasar Ibadah",duration:"9 menit",
+  intro:"Fikih ibadah membahas tata cara dan ketentuan ibadah. Pelaksanaan detail dapat memiliki perbedaan pendapat ulama yang perlu dipelajari secara bijak.",
+  sections:[
+   ["Makna ibadah","Ibadah adalah bentuk penghambaan dan ketaatan kepada Allah. Ibadah mencakup ibadah khusus seperti salat dan puasa, serta perbuatan baik yang diniatkan karena Allah."],
+   ["Bersuci","Thaharah berarti bersuci dari hadas dan najis. Wudu dilakukan sebelum salat ketika seseorang berhadas kecil; mandi wajib berlaku pada keadaan yang ditentukan syariat. Tayamum memiliki ketentuan tersendiri."],
+   ["Salat lima waktu","Salat wajib dilaksanakan lima kali sehari: Subuh, Zuhur, Asar, Magrib, dan Isya. Salat mengajarkan disiplin, ketundukan, dan mengingat Allah."],
+   ["Puasa Ramadan","Puasa Ramadan adalah menahan diri dari hal-hal yang membatalkan sejak terbit fajar hingga terbenam matahari disertai niat, dengan ketentuan dan rukhsah yang dijelaskan dalam fikih."]
+  ],reflection:"Mengapa keteraturan waktu salat dapat membantu membangun kedisiplinan?",
+  refs:["QS. Al-Ma'idah [5]: 6 tentang wudu","QS. Al-Baqarah [2]: 183 tentang kewajiban puasa","QS. An-Nisa' [4]: 103 tentang waktu salat"]},
+ {id:"quran",category:"Al-Qur'an & Hadis",icon:"۞",level:"Menengah",title:"Al-Qur'an dan Hadis sebagai Pedoman",duration:"8 menit",
+  intro:"Al-Qur'an adalah wahyu Allah yang diturunkan kepada Nabi Muhammad SAW. Hadis memuat perkataan, perbuatan, persetujuan, dan sifat Nabi yang menjadi pedoman umat Islam.",
+  sections:[
+   ["Fungsi Al-Qur'an","Al-Qur'an menjadi petunjuk, pembeda antara yang benar dan salah, serta sumber nilai dan pedoman kehidupan."],
+   ["Memahami hadis","Hadis dipelajari dengan memperhatikan sumber, sanad, matan, kualitas, konteks, dan penjelasan ulama. Tidak semua kutipan yang beredar di internet otomatis merupakan hadis sahih."],
+   ["Adab membaca Al-Qur'an","Menjaga kebersihan dan adab, membaca dengan tartil, berusaha memahami makna, serta mengamalkan nilai-nilainya."],
+   ["Belajar secara bertahap","Mulai dari membaca huruf dengan benar, mengenali hukum tajwid dasar, memahami terjemahan, lalu mempelajari tafsir melalui sumber yang tepercaya."]
+  ],reflection:"Apa perbedaan antara membaca teks agama dan memahami konteks pesan yang disampaikan?",
+  refs:["QS. Al-Baqarah [2]: 2 tentang petunjuk","QS. Al-Isra' [17]: 9 tentang petunjuk Al-Qur'an","QS. Al-Muzzammil [73]: 4 tentang membaca tartil"]},
+ {id:"sejarah",category:"Sejarah Peradaban Islam",icon:"⌂",level:"Menengah",title:"Kontribusi Peradaban Islam",duration:"8 menit",
+  intro:"Sejarah peradaban Islam menunjukkan dinamika umat dalam mengembangkan ilmu, pendidikan, seni, perdagangan, dan tata kehidupan masyarakat.",
+  sections:[
+   ["Tradisi ilmu","Masjid, madrasah, perpustakaan, dan majelis ilmu menjadi ruang pembelajaran. Tradisi penerjemahan dan diskusi mempertemukan beragam warisan pengetahuan."],
+   ["Tokoh dan bidang ilmu","Al-Khwarizmi dikenal dalam perkembangan aljabar; Ibn al-Haytham memberi kontribusi penting pada optika; Al-Biruni menulis tentang astronomi dan geografi; Ibn Sina berkontribusi dalam filsafat dan kedokteran."],
+   ["Sikap ilmiah","Mengamati, menguji, berdiskusi, mencatat, dan mengembangkan pengetahuan merupakan bagian dari tradisi keilmuan. Karya ilmiah perlu dinilai berdasarkan bukti dan konteks zamannya."],
+   ["Relevansi masa kini","Pelajar dan mahasiswa dapat meneruskan semangat keilmuan dengan integritas akademik, riset yang bermanfaat, inovasi, dan tanggung jawab sosial."]
+  ],reflection:"Bagaimana semangat keilmuan peradaban Islam dapat diterapkan dalam bidang studimu?",
+  refs:["QS. Al-'Alaq [96]: 1–5 tentang membaca dan ilmu","QS. Al-Mujadilah [58]: 11 tentang derajat orang berilmu"]}
+];
+
+const QUESTIONS = [
+ {cat:"Akidah & Tauhid",q:"Apa makna utama tauhid dalam Islam?",a:["Mengesakan Allah","Mengutamakan tradisi","Menghafal seluruh sejarah","Menghindari ilmu pengetahuan"],correct:0,why:"Tauhid berarti meyakini keesaan Allah dan mengarahkan ibadah hanya kepada-Nya."},
+ {cat:"Akidah & Tauhid",q:"Berikut yang termasuk rukun iman adalah ...",a:["Zakat, puasa, dan haji","Iman kepada kitab-kitab Allah","Wudu dan tayamum","Salat Jumat dan Id"],correct:1,why:"Iman kepada kitab-kitab Allah merupakan salah satu dari enam rukun iman."},
+ {cat:"Akidah & Tauhid",q:"Jumlah rukun iman yang umum diajarkan adalah ...",a:["Empat","Lima","Enam","Tujuh"],correct:2,why:"Enam rukun iman: Allah, malaikat, kitab, rasul, hari akhir, serta qada dan qadar."},
+ {cat:"Akhlak & Adab",q:"Sikap memeriksa kebenaran berita sebelum membagikannya disebut ...",a:["Tabayyun","Takabur","Riya","Israf"],correct:0,why:"Tabayyun adalah memeriksa dan mengklarifikasi informasi agar tidak menyebarkan kekeliruan."},
+ {cat:"Akhlak & Adab",q:"Contoh perilaku amanah adalah ...",a:["Menyebarkan rahasia teman","Mengabaikan tugas kelompok","Menjaga dan menunaikan tanggung jawab","Mengubah data agar terlihat baik"],correct:2,why:"Amanah berarti menjaga kepercayaan dan menunaikan tanggung jawab."},
+ {cat:"Akhlak & Adab",q:"Sikap yang tepat saat berbeda pendapat adalah ...",a:["Menghina lawan bicara","Berdiskusi dengan santun","Memutus pertemanan","Menyebarkan fitnah"],correct:1,why:"Perbedaan perlu disikapi dengan adab, penghormatan, dan argumentasi yang baik."},
+ {cat:"Fikih Ibadah",q:"Thaharah secara umum berkaitan dengan ...",a:["Bersuci","Perdagangan","Sejarah","Warisan"],correct:0,why:"Thaharah berarti bersuci dari hadas dan najis sesuai ketentuan fikih."},
+ {cat:"Fikih Ibadah",q:"Salat wajib dalam sehari semalam berjumlah ...",a:["Tiga waktu","Empat waktu","Lima waktu","Enam waktu"],correct:2,why:"Salat wajib harian terdiri dari Subuh, Zuhur, Asar, Magrib, dan Isya."},
+ {cat:"Fikih Ibadah",q:"Puasa Ramadan dilakukan sejak ...",a:["Tengah malam sampai pagi","Terbit fajar sampai terbenam matahari","Zuhur sampai Isya","Setelah sahur sampai Zuhur"],correct:1,why:"Puasa Ramadan berlangsung sejak terbit fajar hingga terbenam matahari, disertai niat dan ketentuan syariat."},
+ {cat:"Al-Qur'an & Hadis",q:"Al-Qur'an diturunkan kepada Nabi ...",a:["Musa AS","Isa AS","Ibrahim AS","Muhammad SAW"],correct:3,why:"Al-Qur'an merupakan wahyu Allah yang diturunkan kepada Nabi Muhammad SAW."},
+ {cat:"Al-Qur'an & Hadis",q:"Membaca Al-Qur'an secara perlahan, jelas, dan teratur disebut ...",a:["Tartil","Tabayyun","Tayamum","Ijtihad"],correct:0,why:"Tartil adalah membaca dengan teratur dan jelas, sesuai tuntunan."},
+ {cat:"Al-Qur'an & Hadis",q:"Mengapa sumber hadis perlu diperiksa?",a:["Semua kutipan pasti benar","Agar mengetahui sumber dan kualitas riwayat","Supaya tidak perlu belajar","Karena hadis tidak penting"],correct:1,why:"Pemeriksaan sumber dan kualitas membantu menghindari penyebaran kutipan yang tidak valid."},
+ {cat:"Sejarah Peradaban Islam",q:"Al-Khwarizmi dikenal luas karena kontribusinya dalam bidang ...",a:["Aljabar dan matematika","Seni pahat","Arsitektur modern","Biologi molekuler"],correct:0,why:"Al-Khwarizmi berperan penting dalam perkembangan aljabar dan matematika."},
+ {cat:"Sejarah Peradaban Islam",q:"Ibn al-Haytham memberi kontribusi penting pada bidang ...",a:["Optika","Musik pop","Geologi lempeng modern","Robotika"],correct:0,why:"Ibn al-Haytham dikenal atas kajian optika dan pendekatan ilmiahnya."},
+ {cat:"Sejarah Peradaban Islam",q:"Sikap yang relevan untuk meneruskan tradisi keilmuan adalah ...",a:["Menolak bukti","Menyalin tanpa mencantumkan sumber","Berpikir kritis dan menjaga integritas akademik","Menghindari diskusi"],correct:2,why:"Tradisi ilmu perlu diteruskan dengan bukti, diskusi, kejujuran, dan tanggung jawab."}
+];
+
+const ACHIEVEMENTS = [
+ {id:"first",icon:"✦",name:"Langkah Pertama",desc:"Menyelesaikan satu materi",test:s=>s.completed.length>=1},
+ {id:"reader",icon:"📚",name:"Penjelajah Ilmu",desc:"Menyelesaikan tiga materi",test:s=>s.completed.length>=3},
+ {id:"quiz",icon:"✎",name:"Berani Mencoba",desc:"Menyelesaikan kuis pertama",test:s=>s.quizAttempts>=1},
+ {id:"star",icon:"★",name:"Bintang Kuis",desc:"Mendapat nilai minimal 80",test:s=>s.bestScore>=80},
+ {id:"complete",icon:"🏅",name:"Pembelajar Konsisten",desc:"Menyelesaikan seluruh materi",test:s=>s.completed.length>=MATERIALS.length}
+];
+
+</script>
+<script>
+const STORAGE_KEY="deenova_v1";
+const defaultState={name:"Sahabat Deenova",completed:[],quizAttempts:0,bestScore:0,lastScore:null,quizHistory:[],activeCategory:"akidah"};
+let state=loadState(),currentPage="home",selectedQuiz=[],quizIndex=0,quizAnswers=[],quizFinished=false,activeMaterial="akidah",toastTimer;
+function loadState(){try{return {...defaultState,...JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}")}}catch(e){return {...defaultState}}}
+function save(){localStorage.setItem(STORAGE_KEY,JSON.stringify(state));updateProfile()}
+function updateProfile(){document.getElementById("profileName").textContent=state.name;document.querySelector(".avatar").textContent=(state.name.trim()[0]||"S").toUpperCase()}
+function toast(msg){const t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove("show"),2400)}
+function pct(){return Math.round(state.completed.length/MATERIALS.length*100)}
+function go(page){currentPage=page;document.querySelectorAll(".nav-item").forEach(b=>b.classList.toggle("active",b.dataset.page===page));document.getElementById("crumb").textContent=({home:"Beranda",learn:"Pusat Belajar",quiz:"Smart Quiz",audio:"Audio Learning",quran:"Quran Corner",progress:"Progres Saya",achievements:"Pencapaian",team:"Profil Kelompok"})[page]||"Beranda";document.getElementById("sidebar").classList.remove("open");render()}
+function render(){const el=document.getElementById("appContent");({home:homePage,learn:learnPage,quiz:quizPage,audio:audioPage,quran:quranPage,progress:progressPage,achievements:achievementsPage,team:teamPage}[currentPage]||homePage)(el)}
+function homePage(el){el.innerHTML=`
+ <section class="hero"><div><div class="eyebrow">ISLAMIC INTERACTIVE LEARNING PLATFORM</div><h1>Assalamu'alaikum, ${escapeHtml(state.name)}!</h1><p>Temukan ruang belajar Islam yang lebih mudah, interaktif, dan menyenangkan. Pelajari materi, dengarkan penjelasan, lalu uji pemahamanmu.</p><button class="btn light" data-go="learn">Mulai Belajar <span>→</span></button></div><div class="hero-art"><div class="orb">۞</div></div></section>
+ <div class="stats">
+  ${stat("▤","Materi selesai",state.completed.length,"dari "+MATERIALS.length+" materi")}
+  ${stat("✎","Kuis dikerjakan",state.quizAttempts,"total percobaan")}
+  ${stat("★","Nilai terbaik",state.bestScore+"%","hasil kuis terbaik")}
+  ${stat("◉","Progres belajar",pct()+"%","materi yang dituntaskan")}
+ </div>
+ <div class="section-head"><div><h2>Jelajahi ruang belajar</h2><p>Pilih topik yang ingin kamu pelajari hari ini.</p></div><button class="text-link" data-go="learn">Lihat semua →</button></div>
+ <div class="grid-3">${MATERIALS.slice(0,3).map(m=>`<article class="feature-card" data-material="${m.id}"><div class="card-icon">${m.icon}</div><span class="tag">${m.level}</span><h3>${m.category}</h3><p>${m.intro}</p><p style="margin-top:13px;color:var(--green);font-weight:700">Pelajari materi →</p></article>`).join("")}</div>
+ <div class="two-col"><section><div class="section-head"><div><h2>Lanjutkan perjalananmu</h2><p>Target kecil, konsisten setiap hari.</p></div></div><div class="panel"><div class="continue-row"><div class="continue-icon">◉</div><div><b>Progres pembelajaran</b><small>${state.completed.length} dari ${MATERIALS.length} materi telah selesai</small><div class="progress-track" style="margin-top:9px"><div class="progress-fill" style="width:${pct()}%"></div></div></div><button data-go="progress">Lihat</button></div><div class="continue-row"><div class="continue-icon">✎</div><div><b>Uji pemahaman</b><small>15 pertanyaan dari lima kategori</small></div><button data-go="quiz">Mulai</button></div></div></section>
+ <section><div class="section-head"><div><h2>Pengingat hari ini</h2><p>Refleksi singkat untuk belajar.</p></div></div><div class="panel"><div class="card-icon">✦</div><h3>Ilmu dan amal</h3><p class="subtext">Ilmu tidak hanya dikumpulkan, tetapi juga diupayakan untuk membentuk sikap dan memberi manfaat.</p><div class="callout">“Sebaik-baik manusia adalah yang paling bermanfaat bagi manusia.” <br><small>HR. Ahmad — pelajari takhrij dan penjelasan hadis melalui guru/sumber hadis tepercaya.</small></div></div></section></div>`}
+function stat(icon,label,value,small){return `<div class="stat"><div class="stat-top"><span>${label}</span><span class="stat-icon">${icon}</span></div><strong>${value}</strong><small>${small}</small></div>`}
+function learnPage(el){const m=MATERIALS.find(x=>x.id===activeMaterial)||MATERIALS[0];el.innerHTML=`<div class="eyebrow">LEARNING CENTER</div><h1 class="page-title">Pusat Belajar Islam</h1><p class="subtext">Materi ringkas sebagai pengantar untuk pelajar dan mahasiswa. Pilih kategori di samping untuk mulai membaca.</p>
+ <div class="lesson-layout"><aside class="panel"><h3>Kategori materi</h3><div class="category-list">${MATERIALS.map(x=>`<button class="category-btn ${x.id===m.id?"active":""}" data-material="${x.id}">${x.icon} &nbsp;${x.category}</button>`).join("")}</div><p class="small-note" style="margin-top:18px">Materi ini bersifat pengantar dan bukan pengganti pembelajaran bersama guru atau ahli.</p></aside>
+ <article class="panel lesson-detail"><div><span class="tag">${m.level}</span><span class="tag">${m.duration}</span>${state.completed.includes(m.id)?'<span class="tag">✓ Selesai</span>':""}</div><h2>${m.title}</h2><p>${m.intro}</p>${m.sections.map((s,i)=>`<h3>${i+1}. ${s[0]}</h3><p>${s[1]}</p>`).join("")}<div class="callout"><b>Renungkan:</b><br>${m.reflection}</div><h3>Rujukan untuk dipelajari</h3><ul>${m.refs.map(r=>`<li>${r}</li>`).join("")}</ul><p class="small-note">Catatan: nomor surah/ayat dan rujukan hadis disediakan sebagai penunjuk belajar. Baca teks dan tafsir dari mushaf/portal resmi atau kitab rujukan; jangan menjadikan ringkasan ini sebagai fatwa.</p><div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:20px"><button class="btn" id="completeMaterial">${state.completed.includes(m.id)?"✓ Materi sudah selesai":"Tandai selesai"}</button><button class="btn outline" id="listenMaterial">♫ Dengarkan ringkasan</button><button class="btn outline" data-go="quiz">Latihan kuis →</button></div></article></div>`;
+ document.getElementById("completeMaterial").onclick=()=>{if(!state.completed.includes(m.id)){state.completed.push(m.id);save();toast("Materi berhasil ditandai selesai.");render()}else toast("Materi ini sudah selesai.")};
+ document.getElementById("listenMaterial").onclick=()=>speak(`${m.title}. ${m.intro}. `+m.sections.map(s=>s[0]+". "+s[1]).join(". "));
+}
+function quizPage(el){if(!selectedQuiz.length){selectedQuiz=[...QUESTIONS].sort(()=>Math.random()-.5).slice(0,10);quizIndex=0;quizAnswers=[];quizFinished=false}
+ if(quizFinished){const score=quizAnswers.filter((a,i)=>a===selectedQuiz[i].correct).length;const percent=Math.round(score/selectedQuiz.length*100);el.innerHTML=`<div class="eyebrow">HASIL SMART QUIZ</div><h1 class="page-title">Kuis selesai!</h1><div class="quiz-wrap panel" style="text-align:center"><div class="achievement-icon" style="height:75px;width:75px;font-size:30px">★</div><h2 style="font-size:30px;margin:5px">${percent}%</h2><p class="subtext">${score} jawaban benar dari ${selectedQuiz.length} pertanyaan.</p><div class="callout">${percent>=80?"Hebat! Pertahankan semangat belajarmu.":percent>=60?"Bagus, terus tingkatkan pemahamanmu.":"Tidak apa-apa. Pelajari kembali materi dan coba lagi."}</div><h3 style="text-align:left">Pembahasan</h3>${selectedQuiz.map((q,i)=>`<div style="text-align:left;border-top:1px solid var(--line);padding:12px 0"><b style="font-size:11px">${i+1}. ${q.q}</b><p class="small-note">Jawaban benar: ${q.a[q.correct]} ${quizAnswers[i]===q.correct?"• Jawabanmu benar":"• Jawabanmu: "+(q.a[quizAnswers[i]]||"Belum dijawab")}</p><p class="small-note">${q.why}</p></div>`).join("")}<button class="btn" id="retryQuiz">Coba kuis lagi</button> <button class="btn outline" data-go="learn">Pelajari materi</button></div>`;return}
+ const q=selectedQuiz[quizIndex];el.innerHTML=`<div class="eyebrow">SMART QUIZ</div><h1 class="page-title">Uji pemahamanmu</h1><p class="subtext">Sepuluh pertanyaan acak dari lima kategori. Pilih satu jawaban yang paling tepat.</p><div class="quiz-wrap panel"><div class="quiz-top"><span class="tag">${q.cat}</span><b style="font-size:10px">Pertanyaan ${quizIndex+1} / ${selectedQuiz.length}</b></div><div class="progress-track"><div class="progress-fill" style="width:${(quizIndex+1)/selectedQuiz.length*100}%"></div></div><h2 class="quiz-question">${q.q}</h2><div id="answerList">${q.a.map((a,i)=>`<button class="answer ${quizAnswers[quizIndex]===i?"selected":""}" data-answer="${i}"><b style="color:#9aaa9f;margin-right:12px">${String.fromCharCode(65+i)}</b>${a}</button>`).join("")}</div><div class="quiz-actions"><button class="btn outline" id="prevQ" ${quizIndex===0?"disabled":""}>← Sebelumnya</button><button class="btn" id="nextQ">${quizIndex===selectedQuiz.length-1?"Selesaikan kuis":"Berikutnya →"}</button></div></div>`;
+ document.querySelectorAll("[data-answer]").forEach(b=>b.onclick=()=>{quizAnswers[quizIndex]=Number(b.dataset.answer);render()});
+ document.getElementById("prevQ").onclick=()=>{quizIndex--;render()};
+ document.getElementById("nextQ").onclick=()=>{if(quizAnswers[quizIndex]===undefined){toast("Pilih satu jawaban terlebih dahulu.");return}if(quizIndex<selectedQuiz.length-1){quizIndex++;render()}else finishQuiz()};
+}
+function finishQuiz(){const score=quizAnswers.filter((a,i)=>a===selectedQuiz[i].correct).length;const percent=Math.round(score/selectedQuiz.length*100);state.quizAttempts++;state.bestScore=Math.max(state.bestScore,percent);state.lastScore=percent;state.quizHistory.unshift({date:new Date().toISOString(),score:percent});state.quizHistory=state.quizHistory.slice(0,10);save();quizFinished=true;render()}
+function audioPage(el){el.innerHTML=`<div class="eyebrow">AUDIO LEARNING</div><h1 class="page-title">Belajar dengan mendengarkan</h1><p class="subtext">Gunakan fitur suara perangkat untuk mendengarkan ringkasan materi. Suara yang dihasilkan mengikuti ketersediaan bahasa pada browser/perangkat.</p><div class="panel" style="margin-top:22px"><h3>Audio penjelasan materi</h3><p class="small-note">Tekan tombol Dengarkan. Kamu dapat menghentikan suara kapan saja dan memilih kecepatan.</p>${MATERIALS.map(m=>`<div class="audio-card"><div class="audio-symbol">${m.icon}</div><div><h3>${m.title}</h3><p>${m.duration} • ${m.category}</p></div><div class="audio-controls"><select aria-label="Kecepatan suara" id="speed-${m.id}"><option value=".85">0.85×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option></select><button class="btn small" data-speak="${m.id}">▶ Dengarkan</button></div></div>`).join("")}<button class="btn outline small" id="stopSpeech">■ Hentikan audio</button></div><div class="callout">Fitur text-to-speech memerlukan browser yang mendukung Speech Synthesis. Untuk audio murottal, gunakan pemutar Quran Corner dan koneksi internet.</div>`;
+ document.querySelectorAll("[data-speak]").forEach(b=>b.onclick=()=>{const m=MATERIALS.find(x=>x.id===b.dataset.speak);const speed=Number(document.getElementById("speed-"+m.id).value);speak(m.title+". "+m.intro+". "+m.sections.map(s=>s[0]+". "+s[1]).join(". "),speed)});
+ document.getElementById("stopSpeech").onclick=()=>{if("speechSynthesis"in window)speechSynthesis.cancel();toast("Audio dihentikan.")};
+}
+function quranPage(el){el.innerHTML=`<div class="eyebrow">QURAN CORNER</div><h1 class="page-title">Dekat dengan Al-Qur'an</h1><p class="subtext">Ruang pengantar untuk mengenal surah, makna, dan latihan tajwid dasar.</p><div class="grid-2" style="margin-top:20px"><section class="panel"><h3>Surah Al-Ikhlas</h3><span class="tag">Surah ke-112 • 4 ayat</span><div class="verse-card"><div class="arabic">قُلْ هُوَ اللّٰهُ اَحَدٌ ۚ</div><div class="translation">Katakanlah (Muhammad), “Dialah Allah, Yang Maha Esa.”</div><span class="verse-ref">Al-Ikhlas [112]: 1</span></div><div class="verse-card"><div class="arabic">اَللّٰهُ الصَّمَدُ ۚ</div><div class="translation">Allah tempat meminta segala sesuatu.</div><span class="verse-ref">Al-Ikhlas [112]: 2</span></div><div class="verse-card"><div class="arabic">لَمْ يَلِدْ وَلَمْ يُوْلَدْ ۙ</div><div class="translation">(Allah) tidak beranak dan tidak pula diperanakkan.</div><span class="verse-ref">Al-Ikhlas [112]: 3</span></div><div class="verse-card"><div class="arabic">وَلَمْ يَكُنْ لَّهٗ كُفُوًا اَحَدٌ</div><div class="translation">Dan tidak ada sesuatu yang setara dengan Dia.</div><span class="verse-ref">Al-Ikhlas [112]: 4</span></div><p class="small-note">Teks Arab dan terjemahan perlu dicocokkan kembali dengan mushaf/terjemahan resmi Kementerian Agama sebelum publikasi.</p></section>
+ <section><div class="panel"><h3>Audio murottal (online)</h3><p class="small-note">Contoh audio Surah Al-Ikhlas. Pemutaran memerlukan internet dan sumber audio pihak ketiga.</p><audio controls preload="none" style="width:100%;margin:14px 0" src="https://everyayah.com/data/Alafasy_128kbps/112001.mp3">Browser tidak mendukung audio.</audio><a class="text-link" href="https://quran.kemenag.go.id/" target="_blank" rel="noopener">Buka Qur'an Kemenag →</a></div><div class="panel" style="margin-top:14px"><h3>Tajwid dasar</h3><div class="continue-row"><div class="continue-icon">م</div><div><b>Mad</b><small>Pemanjangan bunyi huruf sesuai jenis dan ketentuannya.</small></div></div><div class="continue-row"><div class="continue-icon">ن</div><div><b>Nun sukun/tanwin</b><small>Hukum bacaan meliputi izhar, idgham, iqlab, dan ikhfa.</small></div></div><div class="continue-row"><div class="continue-icon">مّ</div><div><b>Mim sukun</b><small>Hukum bacaan meliputi izhar syafawi, ikhfa syafawi, dan idgham mimi.</small></div></div><p class="small-note">Pelafalan tajwid sebaiknya dipraktikkan langsung di hadapan guru/ustaz agar makhraj dan sifat huruf dapat dikoreksi.</p></div></section></div><div class="panel" style="margin-top:15px"><h3>Latihan pemahaman</h3><p class="subtext">Apa tujuan mempelajari tajwid?</p><button class="btn outline small" id="tajwidAnswer">Lihat jawaban</button><p id="tajwidExplain" class="small-note hidden">Tajwid dipelajari agar membaca Al-Qur'an dengan benar sesuai kaidah pelafalan huruf dan hukum bacaannya. Praktik perlu bimbingan guru.</p></div>`;document.getElementById("tajwidAnswer").onclick=()=>document.getElementById("tajwidExplain").classList.toggle("hidden")}
+function progressPage(el){el.innerHTML=`<div class="eyebrow">LEARNING ANALYTICS</div><h1 class="page-title">Progres belajar saya</h1><p class="subtext">Pantau materi dan hasil kuis yang tersimpan di browser/perangkat ini.</p><div class="stats">${stat("▤","Materi selesai",state.completed.length,"dari "+MATERIALS.length)}${stat("◉","Progres",pct()+"%","penyelesaian materi")}${stat("✎","Percobaan kuis",state.quizAttempts,"total kuis")}${stat("★","Nilai terbaik",state.bestScore+"%","skor tertinggi")}</div><div class="two-col"><section class="panel"><h3>Status setiap materi</h3><div class="table-like">${MATERIALS.map(m=>`<div class="progress-item"><div class="progress-item-top"><b>${m.category}</b><span>${state.completed.includes(m.id)?"Selesai":"Belum selesai"}</span></div><div class="progress-track"><div class="progress-fill" style="width:${state.completed.includes(m.id)?100:0}%"></div></div></div>`).join("")}</div></section><section class="panel"><h3>Riwayat kuis</h3>${state.quizHistory.length?state.quizHistory.map(h=>`<div class="continue-row"><div class="continue-icon">★</div><div><b>Nilai ${h.score}%</b><small>${new Date(h.date).toLocaleString("id-ID")}</small></div></div>`).join(""):'<div class="empty">Belum ada kuis yang dikerjakan.</div>'}</section></div><p class="small-note" style="margin-top:14px">Catatan: data progres disimpan secara lokal menggunakan localStorage. Data tidak otomatis tersinkron antarperangkat dan dapat hilang jika data browser dihapus.</p>`}
+function achievementsPage(el){el.innerHTML=`<div class="eyebrow">ACHIEVEMENT SYSTEM</div><h1 class="page-title">Pencapaian belajar</h1><p class="subtext">Setiap langkah kecil adalah kemajuan. Selesaikan aktivitas untuk membuka lencana.</p><div class="stats">${stat("♜","Lencana terbuka",ACHIEVEMENTS.filter(a=>a.test(state)).length,"dari "+ACHIEVEMENTS.length+" lencana")}${stat("✦","Poin belajar",state.completed.length*20+state.quizAttempts*10,"poin aktivitas")}${stat("▤","Materi selesai",state.completed.length,"materi")}${stat("★","Nilai terbaik",state.bestScore+"%","skor kuis")}</div><div class="grid-3">${ACHIEVEMENTS.map(a=>{const ok=a.test(state);return `<article class="achievement-card ${ok?"":"locked"}"><div class="achievement-icon">${a.icon}</div><h3>${a.name}</h3><p>${a.desc}</p><span class="tag">${ok?"Terbuka":"Terkunci"}</span></article>`}).join("")}</div>`}
+function speak(text,speed=1){if(!("speechSynthesis"in window)){toast("Browser ini belum mendukung audio otomatis.");return}speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang="id-ID";u.rate=speed;u.pitch=1;speechSynthesis.speak(u)}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+
+function teamPage(el){
+ const members=[
+  {name:"RAFAEL ADI PUTRA AFANDI",nim:"20241336020",initial:"R",role:"Koordinator Kelompok"},
+  {name:"NIZAM AINUN ASHAR",nim:"20241336013",initial:"N",role:"Anggota Kelompok"},
+  {name:"MUHAMMAD ADITYA",nim:"20241336022",initial:"M",role:"Anggota Kelompok"},
+  {name:"ABY KARREL A'YUNI",nim:"20241336024",initial:"A",role:"Anggota Kelompok"}
+ ];
+ el.innerHTML=`
+ <div class="team-hero">
+  <div class="eyebrow">MEET THE TEAM • DEENOVA PROJECT</div>
+  <h1>Kenali Tim di Balik DEENOVA</h1>
+  <p>Kami adalah mahasiswa Universitas Muhammadiyah Surabaya semester 5 yang berkolaborasi menghadirkan pengalaman belajar Islam yang lebih interaktif, mudah diakses, dan dekat dengan generasi digital.</p>
+  <div class="team-pill">✦ KELOMPOK 1 &nbsp; | &nbsp; SEMESTER 5</div>
+ </div>
+ <div class="section-head"><div><h2>Anggota Kelompok 1</h2><p>Empat individu, satu semangat untuk belajar dan berkarya.</p></div></div>
+ <div class="grid-2 team-grid">${members.map((m,i)=>`
+  <article class="team-member">
+   <div class="member-top"><div class="member-avatar">${m.initial}</div><span class="member-no">0${i+1}</span></div>
+   <div class="member-role">${m.role}</div><h3>${m.name}</h3>
+   <div class="member-nim">NIM <b>${m.nim}</b></div>
+  </article>`).join("")}</div>
+ <div class="team-note">
+  <div class="team-note-icon">✧</div>
+  <div><h3>Belajar Bersama, Bertumbuh Bersama</h3>
+  <p>DEENOVA merupakan wujud kolaborasi dan kreativitas Kelompok 1 dalam mengembangkan media edukasi keislaman berbasis digital. Kami percaya teknologi dapat menjadi jembatan untuk memperluas wawasan, menumbuhkan karakter, dan menghadirkan manfaat bagi sesama.</p>
+  <small>Mahasiswa • Universitas Muhammadiyah Surabaya • Semester 5</small></div>
+ </div>`;
+}
+document.addEventListener("click",e=>{const nav=e.target.closest("[data-go]");if(nav){if(currentPage==="quiz"&&nav.dataset.go!=="quiz"&&!quizFinished){selectedQuiz=[]}go(nav.dataset.go);return}const mat=e.target.closest("[data-material]");if(mat){activeMaterial=mat.dataset.material;go("learn")}});
+document.querySelectorAll(".nav-item").forEach(b=>b.addEventListener("click",()=>{if(currentPage==="quiz"&&!quizFinished&&b.dataset.page!=="quiz")selectedQuiz=[];go(b.dataset.page)}));
+document.getElementById("mobileMenu").onclick=()=>document.getElementById("sidebar").classList.toggle("open");
+document.getElementById("editName").onclick=()=>{const n=prompt("Masukkan nama panggilan:",state.name);if(n&&n.trim()){state.name=n.trim().slice(0,35);save();render();toast("Nama profil diperbarui.")}};
+document.getElementById("resetProgress").onclick=()=>{if(confirm("Reset seluruh progres dan riwayat DEENOVA di browser ini?")){state={...defaultState};save();selectedQuiz=[];quizFinished=false;go("home");toast("Progres berhasil direset.")}};
+document.getElementById("today").textContent=new Date().toLocaleDateString("id-ID",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+updateProfile();render();
+
+</script>
+</body>
+</html>
